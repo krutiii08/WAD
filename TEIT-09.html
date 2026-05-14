@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>TravelMate</title>
+
+    <!-- jQuery Mobile CDN -->
+
+    <link rel="stylesheet"
+    href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+        }
+
+        .ui-page{
+            background: white !important;
+        }
+
+        /* Header */
+
+        .custom-header{
+            background: #1e3a5f !important;
+            border: none !important;
+        }
+
+        .custom-header h1{
+            color: white !important;
+            letter-spacing: 1px;
+        }
+
+        /* Hero Section */
+
+        .hero{
+            background: #1e3a5f;
+            color: white;
+            padding: 45px 20px;
+            text-align: center;
+            border-radius: 15px;
+            margin-top: 15px;
+        }
+
+        .hero h2{
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .hero p{
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        /* Cards */
+
+        .card{
+            background: white;
+            padding: 18px;
+            margin-top: 18px;
+            border-radius: 14px;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .card h3{
+            color: #1e3a5f;
+            margin-bottom: 8px;
+        }
+
+        .card p{
+            color: #555;
+            line-height: 1.5;
+        }
+
+        /* Buttons */
+
+        .custom-btn{
+            background: #1e3a5f !important;
+            color: white !important;
+            border: none !important;
+        }
+
+        /* Footer */
+
+        .footer{
+            background: #1e3a5f !important;
+            color: white !important;
+            text-align: center;
+            border: none !important;
+        }
+
+        /* Contact Form */
+
+        .contact-form{
+            background: white;
+            padding: 18px;
+            border-radius: 14px;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+            margin-top: 15px;
+        }
+
+        /* About Section */
+
+        .about{
+            background: #f8f9fb;
+            padding: 15px;
+            border-radius: 12px;
+            margin-top: 18px;
+        }
+
+        .about h3{
+            color: #1e3a5f;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- HOME PAGE -->
+
+<div data-role="page" id="home">
+
+    <div data-role="header" class="custom-header">
+
+        <h1>TravelMate</h1>
+
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#home" class="ui-btn-active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <!-- Hero Section -->
+
+        <div class="hero">
+
+            <h2>Explore Beautiful Destinations</h2>
+
+            <p>
+                Responsive mobile travel website designed
+                using jQuery Mobile framework.
+            </p>
+
+            <a href="#services"
+            class="ui-btn ui-corner-all custom-btn">
+            Explore Now
+            </a>
+
+        </div>
+
+        <!-- Cards -->
+
+        <div class="card">
+
+            <h3>Beach Tours</h3>
+
+            <p>
+                Enjoy peaceful beaches and relaxing vacations
+                with premium travel packages.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Mountain Adventures</h3>
+
+            <p>
+                Adventure trips with trekking and beautiful
+                mountain views.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Hotel Booking</h3>
+
+            <p>
+                Easy hotel booking with affordable pricing
+                and best facilities.
+            </p>
+
+        </div>
+
+        <!-- About -->
+
+        <div class="about">
+
+            <h3>About Us</h3>
+
+            <p>
+                TravelMate provides smooth mobile experience
+                and simple navigation for travel booking services.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div data-role="footer" class="footer">
+
+        <h4>TravelMate © 2026</h4>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- SERVICES PAGE -->
+
+<div data-role="page" id="services">
+
+    <div data-role="header" class="custom-header">
+
+        <h1>Our Services</h1>
+
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <ul data-role="listview" data-inset="true">
+
+            <li>
+                <h2>Flight Booking</h2>
+                <p>Easy domestic and international booking.</p>
+            </li>
+
+            <li>
+                <h2>Tour Packages</h2>
+                <p>Affordable customized travel packages.</p>
+            </li>
+
+            <li>
+                <h2>Travel Guide</h2>
+                <p>Professional support for travellers.</p>
+            </li>
+
+            <li>
+                <h2>Hotel Reservation</h2>
+                <p>Best hotels at reasonable prices.</p>
+            </li>
+
+        </ul>
+
+        <a href="#home"
+        class="ui-btn ui-corner-all custom-btn">
+        Back To Home
+        </a>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- CONTACT PAGE -->
+
+<div data-role="page" id="contact">
+
+    <div data-role="header" class="custom-header">
+
+        <h1>Contact Us</h1>
+
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <div class="contact-form">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter phone number">
+
+            <label>Message</label>
+            <textarea placeholder="Enter your message"></textarea>
+
+            <button class="ui-btn ui-corner-all custom-btn">
+                Submit
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Office Information</h3>
+
+            <p>
+                Pune, Maharashtra <br><br>
+                +91 9876543210 <br><br>
+                support@travelmate.com
+            </p>
+
+        </div>
+
+        <a href="#home"
+        class="ui-btn ui-corner-all custom-btn">
+        Go Home
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
